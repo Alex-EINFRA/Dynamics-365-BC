@@ -1,0 +1,9 @@
+.alpackages/
+.altemplates/
+.snapshots/
+*.app
+rad.json
+*.xlsx
+*.xls
+*.csv
+*.bak
