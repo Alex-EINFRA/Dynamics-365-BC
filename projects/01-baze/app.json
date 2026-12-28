@@ -1,14 +1,14 @@
 {
-  "id": "ddfaa338-31ec-47ad-b46d-cc19e34a533a",
-  "name": "M0 Hello World",
+  "id": "b927cd4d-dfd7-4ad1-a0a0-768a3735e17d",
+  "name": "M1 Calculator",
   "publisher": "Alexandru Racz",
   "version": "1.0.0.0",
   "brief": "",
-  "description": "A simple Hello World project for Dynamics 365 Business Central",
+  "description": "",
   "privacyStatement": "",
   "EULA": "",
   "help": "",
-  "url": "https://www.linkedin.com/in/alexandru-racz/",
+  "url": "",
   "logo": "",
   "dependencies": [],
   "screenshots": [],
@@ -16,7 +16,7 @@
   "application": "29.0.0.0",
   "idRanges": [
     {
-      "from": 50100,
+      "from": 50101,
       "to": 50149
     }
   ],
