@@ -5,7 +5,6 @@ page 50120 "M3 Receivables Monitor"
     Caption = 'Monitorizare creante';
     ApplicationArea = All;
     UsageCategory = Lists;
-    CardPageId = "Customer Card";
     Editable = false;
     InsertAllowed = false;
     DeleteAllowed = false;
@@ -73,9 +72,22 @@ page 50120 "M3 Receivables Monitor"
                 end;
             }
         }
+        area(Navigation)
+        {
+            action(OpenCard)
+            {
+                ApplicationArea = All;
+                Caption = 'Fisa client';
+                ToolTip = 'Deschide fisa clientului selectat.';
+                Image = Customer;
+                RunObject = page "Customer Card";
+                RunPageLink = "No." = field("No.");
+            }
+        }
         area(Promoted)
         {
             actionref(RecalcAll_Promoted; RecalcAll) { }
+            actionref(OpenCard_Promoted; OpenCard) { }
         }
     }
 
