@@ -1,0 +1,32 @@
+{
+  "id": "ddfaa338-31ec-47ad-b46d-cc19e34a533a",
+  "name": "M0 Hello World",
+  "publisher": "Alexandru Racz",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "A simple Hello World project for Dynamics 365 Business Central",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "https://www.linkedin.com/in/alexandru-racz/",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
